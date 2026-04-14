@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://popho4j5qb5w"]
+
+[ext_resource type="Texture2D" uid="uid://pn7y7xb0g628" path="res://assets/2D SCROLL/oak_woods_v1.0/oak_woods_v1.0/decorations/lamp.png" id="1_urswl"]
+[ext_resource type="Texture2D" uid="uid://btu4ws1tilcav" path="res://scenes/LUZ.webp" id="2_xkaft"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ijh7g"]
+atlas = ExtResource("1_urswl")
+region = Rect2(0, 0, 23, 57)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b2td4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ijh7g")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=453142249]
+z_index = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2005364095]
+sprite_frames = SubResource("SpriteFrames_b2td4")
+
+[node name="PointLight2D" type="PointLight2D" parent="AnimatedSprite2D" unique_id=36747106]
+position = Vector2(-6, -6)
+texture = ExtResource("2_xkaft")

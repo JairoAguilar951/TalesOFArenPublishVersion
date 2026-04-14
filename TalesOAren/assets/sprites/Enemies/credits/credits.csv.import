@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cgvlj4h5jrxe5"
+
+[deps]
+
+files=["res://assets/sprites/Enemies/credits/credits.notes.translation", "res://assets/sprites/Enemies/credits/credits.authors.translation", "res://assets/sprites/Enemies/credits/credits.licenses.translation", "res://assets/sprites/Enemies/credits/credits.urls.translation"]
+
+source_file="res://assets/sprites/Enemies/credits/credits.csv"
+dest_files=["res://assets/sprites/Enemies/credits/credits.notes.translation", "res://assets/sprites/Enemies/credits/credits.authors.translation", "res://assets/sprites/Enemies/credits/credits.licenses.translation", "res://assets/sprites/Enemies/credits/credits.urls.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

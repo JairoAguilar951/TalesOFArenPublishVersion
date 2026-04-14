@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://dtghssomnfehq"]
+
+[ext_resource type="Texture2D" uid="uid://bb4t1ucpdkp78" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00000.png" id="1_078bf"]
+[ext_resource type="Texture2D" uid="uid://dnmdusoos55oc" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00001.png" id="2_4ryd8"]
+[ext_resource type="Texture2D" uid="uid://bvun5qxgqs8yt" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00002.png" id="3_6q0v8"]
+[ext_resource type="Texture2D" uid="uid://dbh8mld2e6345" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00003.png" id="4_cjryd"]
+[ext_resource type="Texture2D" uid="uid://dx2e4nyl8sgao" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00004.png" id="5_o5f2r"]
+[ext_resource type="Texture2D" uid="uid://dvd17365cwclj" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00005.png" id="6_4v08v"]
+[ext_resource type="Texture2D" uid="uid://ypw6302to5qo" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00006.png" id="7_mham2"]
+[ext_resource type="Texture2D" uid="uid://byaoxf1bqdjy3" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00007.png" id="8_7kgoo"]
+[ext_resource type="Texture2D" uid="uid://2ftaidrr42f5" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00008.png" id="9_5wlsb"]
+[ext_resource type="Texture2D" uid="uid://c1hjtlpqdm485" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00009.png" id="10_sjir4"]
+[ext_resource type="Texture2D" uid="uid://b8r7yw627ub5y" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00010.png" id="11_q6ipu"]
+[ext_resource type="Texture2D" uid="uid://bjd6d50sv31ui" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00011.png" id="12_r26in"]
+[ext_resource type="Texture2D" uid="uid://bepidk1yvkdlq" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00012.png" id="13_tn6fj"]
+[ext_resource type="Texture2D" uid="uid://cjegdye5piwfh" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00013.png" id="14_dj35w"]
+[ext_resource type="Texture2D" uid="uid://ctoc02d2dhkq2" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00014.png" id="15_4l55b"]
+[ext_resource type="Texture2D" uid="uid://d356no71jgu8t" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00015.png" id="16_58qbb"]
+[ext_resource type="Texture2D" uid="uid://jbaoltup0t2w" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00016.png" id="17_iujb4"]
+[ext_resource type="Texture2D" uid="uid://drb7bwhydnunh" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00017.png" id="18_f67n2"]
+[ext_resource type="Texture2D" uid="uid://cbnsxnv2hu3j8" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00018.png" id="19_4qeog"]
+[ext_resource type="Texture2D" uid="uid://d4hycxjb5wq3y" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00019.png" id="20_h0gir"]
+[ext_resource type="Texture2D" uid="uid://byh23oqkfjs3g" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00020.png" id="21_4tdd5"]
+[ext_resource type="Texture2D" uid="uid://bmngyy1a1ifgu" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00021.png" id="22_5ulmh"]
+[ext_resource type="Texture2D" uid="uid://b2jdtnchtcpj8" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00022.png" id="23_4vuye"]
+[ext_resource type="Texture2D" uid="uid://byvcertbjwda8" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00023.png" id="24_g2lsg"]
+[ext_resource type="Texture2D" uid="uid://dkukm7hqxcmog" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00024.png" id="25_f505q"]
+[ext_resource type="Texture2D" uid="uid://c1uo0ngu8f2ug" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00025.png" id="26_ox7vg"]
+[ext_resource type="Texture2D" uid="uid://d2o4mhbrtcwdk" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00026.png" id="27_kmodi"]
+[ext_resource type="Texture2D" uid="uid://doac5xxiyiyv6" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00027.png" id="28_vgtc1"]
+[ext_resource type="Texture2D" uid="uid://c7h4pen41vlqo" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00028.png" id="29_sg6jo"]
+[ext_resource type="Texture2D" uid="uid://b3lq5g3mloktt" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant 8 Poison/PlantPosion_00029.png" id="30_q35o5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_74hnj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_078bf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4ryd8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6q0v8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_cjryd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_o5f2r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4v08v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_mham2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_7kgoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5wlsb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sjir4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_q6ipu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_r26in")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_tn6fj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_dj35w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_4l55b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_58qbb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_iujb4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_f67n2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_4qeog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_h0gir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_4tdd5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_5ulmh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_4vuye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_g2lsg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_f505q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_ox7vg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_kmodi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_vgtc1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_sg6jo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_q35o5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 20.0
+}]
+
+[node name="PLANTATECHO" type="AnimatableBody2D" unique_id=626780698]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1433919412]
+sprite_frames = SubResource("SpriteFrames_74hnj")
+autoplay = "default"
+frame_progress = 0.02844725

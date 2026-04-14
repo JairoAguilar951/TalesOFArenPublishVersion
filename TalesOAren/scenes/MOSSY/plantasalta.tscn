@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://ula4hrtybgc8"]
+
+[ext_resource type="Texture2D" uid="uid://bcok4nlqtoe1d" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00000.png" id="1_urkjc"]
+[ext_resource type="Texture2D" uid="uid://c8ne0lvl1nv27" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00001.png" id="2_8q1gy"]
+[ext_resource type="Texture2D" uid="uid://88ak7f8321v5" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00002.png" id="3_t7quo"]
+[ext_resource type="Texture2D" uid="uid://k6rpr0mg8jvw" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00003.png" id="4_8a2vi"]
+[ext_resource type="Texture2D" uid="uid://b4xk7wr5juo3g" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00004.png" id="5_swglk"]
+[ext_resource type="Texture2D" uid="uid://dsspro2yklqqy" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00005.png" id="6_yijx3"]
+[ext_resource type="Texture2D" uid="uid://cm2ak4qyhlupm" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00006.png" id="7_eprds"]
+[ext_resource type="Texture2D" uid="uid://bu7tsl4y4scos" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00007.png" id="8_gmle8"]
+[ext_resource type="Texture2D" uid="uid://hrscp2urw7lq" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00008.png" id="9_j2875"]
+[ext_resource type="Texture2D" uid="uid://c2s7op47un6r2" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00009.png" id="10_i30it"]
+[ext_resource type="Texture2D" uid="uid://dgrcrnkoknxqr" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00010.png" id="11_vs458"]
+[ext_resource type="Texture2D" uid="uid://cewtw6uc8qgg7" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00011.png" id="12_vhmty"]
+[ext_resource type="Texture2D" uid="uid://c50gxuwudihxy" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00012.png" id="13_438nn"]
+[ext_resource type="Texture2D" uid="uid://d2ot3jx7pk5fk" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00013.png" id="14_3v5j8"]
+[ext_resource type="Texture2D" uid="uid://cv8xyxw2ebtcl" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00014.png" id="15_ecs3d"]
+[ext_resource type="Texture2D" uid="uid://cg482agewogw" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00015.png" id="16_d0qqy"]
+[ext_resource type="Texture2D" uid="uid://du7pfgg7yya6" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00016.png" id="17_40vq7"]
+[ext_resource type="Texture2D" uid="uid://b2gmijf6cshga" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00017.png" id="18_1cbxe"]
+[ext_resource type="Texture2D" uid="uid://cdvj6u7yahmmk" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00018.png" id="19_0nsvd"]
+[ext_resource type="Texture2D" uid="uid://b1k2373hb7dmd" path="res://assets/2D SCROLL/mossy/Plant Animations/PlantJump/JumpPlant_00019.png" id="20_iqet8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cogwy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_urkjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_8q1gy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t7quo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8a2vi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_swglk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_yijx3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_eprds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_gmle8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_j2875")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_i30it")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_vs458")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_vhmty")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_438nn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_3v5j8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ecs3d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_d0qqy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_40vq7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_1cbxe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_0nsvd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_iqet8")
+}],
+"loop": true,
+"name": &"default",
+"speed": 19.0
+}]
+
+[node name="PLANTASALTA" type="AnimatableBody2D" unique_id=102362575]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2023398493]
+sprite_frames = SubResource("SpriteFrames_cogwy")
+autoplay = "default"
+frame_progress = 0.7500917

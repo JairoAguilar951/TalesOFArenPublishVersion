@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://qmnjmx6y6xe5"]
+
+[ext_resource type="Texture2D" uid="uid://jlnsvyfhv4yu" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00000.png" id="1_2b1fe"]
+[ext_resource type="Texture2D" uid="uid://itdme5cwd0nd" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00001.png" id="2_xaaj1"]
+[ext_resource type="Texture2D" uid="uid://dqjklt4jl0k6f" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00002.png" id="3_sc4eb"]
+[ext_resource type="Texture2D" uid="uid://yc3d8lem1y2g" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00003.png" id="4_2mnbr"]
+[ext_resource type="Texture2D" uid="uid://l7ac1mop2cdo" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00004.png" id="5_vo770"]
+[ext_resource type="Texture2D" uid="uid://cv1nxl135egf6" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00005.png" id="6_sr0at"]
+[ext_resource type="Texture2D" uid="uid://c454wex433kma" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00006.png" id="7_trdcj"]
+[ext_resource type="Texture2D" uid="uid://bxiu2hiyjseac" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00007.png" id="8_ialfh"]
+[ext_resource type="Texture2D" uid="uid://d1yeftfuc1aa2" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00008.png" id="9_db80f"]
+[ext_resource type="Texture2D" uid="uid://peb5stqm66iq" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00009.png" id="10_n7e2x"]
+[ext_resource type="Texture2D" uid="uid://cawkmieb4fevr" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00010.png" id="11_1q755"]
+[ext_resource type="Texture2D" uid="uid://hvpw40so864t" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00011.png" id="12_46ktn"]
+[ext_resource type="Texture2D" uid="uid://chu27ah2dnqfy" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00012.png" id="13_54ujo"]
+[ext_resource type="Texture2D" uid="uid://wj2jclheouk2" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00013.png" id="14_qvmvn"]
+[ext_resource type="Texture2D" uid="uid://duvt46miorvii" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00014.png" id="15_7nh0g"]
+[ext_resource type="Texture2D" uid="uid://csgmupl78wgsu" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00015.png" id="16_duayo"]
+[ext_resource type="Texture2D" uid="uid://1h0a5idr43wf" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00016.png" id="17_ypjfw"]
+[ext_resource type="Texture2D" uid="uid://s3g3gtxl05ea" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00017.png" id="18_4lwxu"]
+[ext_resource type="Texture2D" uid="uid://cb6oc74d85ngr" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00018.png" id="19_ume4f"]
+[ext_resource type="Texture2D" uid="uid://dcq1hjfq0qyym" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00019.png" id="20_3xvy1"]
+[ext_resource type="Texture2D" uid="uid://buh00k23cp5w3" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00020.png" id="21_gh3l8"]
+[ext_resource type="Texture2D" uid="uid://bclr58mjmccfs" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00021.png" id="22_d8aue"]
+[ext_resource type="Texture2D" uid="uid://blyfyfppht2qk" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00022.png" id="23_7v5q6"]
+[ext_resource type="Texture2D" uid="uid://dp2bgip4ev2gl" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00023.png" id="24_ju4ir"]
+[ext_resource type="Texture2D" uid="uid://b20ouohblmip8" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00024.png" id="25_fysh2"]
+[ext_resource type="Texture2D" uid="uid://br0grs8v5eckj" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00025.png" id="26_n0ogu"]
+[ext_resource type="Texture2D" uid="uid://uweit77epdm1" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00026.png" id="27_pufyi"]
+[ext_resource type="Texture2D" uid="uid://bnd2yxrbdotcy" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00027.png" id="28_wrlnt"]
+[ext_resource type="Texture2D" uid="uid://bwpbjeqi6nnkh" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00028.png" id="29_3jtlh"]
+[ext_resource type="Texture2D" uid="uid://cqk7msth78mni" path="res://assets/2D SCROLL/mossy/Plant Animations/Plant Wind 1/Plant Wind 1_00029.png" id="30_cheve"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ksxtu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2b1fe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_xaaj1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_sc4eb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2mnbr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_vo770")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_sr0at")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_trdcj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ialfh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_db80f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_n7e2x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_1q755")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_46ktn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_54ujo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qvmvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7nh0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_duayo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_ypjfw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_4lwxu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ume4f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_3xvy1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_gh3l8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_d8aue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7v5q6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ju4ir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_fysh2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_n0ogu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_pufyi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_wrlnt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_3jtlh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_cheve")
+}],
+"loop": true,
+"name": &"default",
+"speed": 17.0
+}]
+
+[node name="PASTO1" type="AnimatableBody2D" unique_id=826850969]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1808812804]
+sprite_frames = SubResource("SpriteFrames_ksxtu")
+autoplay = "default"
+frame_progress = 0.6148178

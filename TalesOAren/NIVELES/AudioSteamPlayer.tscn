@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://ctl4ee5n2ls1t"]
+
+[ext_resource type="AudioStream" uid="uid://ddisl7afi4msa" path="res://Musica/Soundtrack/Isometrico.mp3" id="1_1eu11"]
+
+[node name="AudioSteamPlayer" type="AudioStreamPlayer"]
+stream = ExtResource("1_1eu11")
+autoplay = true

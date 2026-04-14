@@ -1,0 +1,18 @@
+{
+  "exportTimestamp": "2026-03-03T03-34-12",
+  "bodyType": "teen",
+  "standardAnimations": {
+    "exported": [],
+    "failed": []
+  },
+  "customAnimations": {
+    "exported": [
+      "slash_128",
+      "backslash_128",
+      "halfslash_128"
+    ],
+    "failed": []
+  },
+  "frameSize": 64,
+  "frameCounts": {}
+}

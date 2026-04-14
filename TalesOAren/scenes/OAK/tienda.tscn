@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://ddlthmuopik8p"]
+
+[ext_resource type="Texture2D" uid="uid://b8vinhn4dkeeg" path="res://assets/2D SCROLL/oak_woods_v1.0/oak_woods_v1.0/decorations/shop_anim.png" id="1_erxby"]
+[ext_resource type="Texture2D" uid="uid://btu4ws1tilcav" path="res://scenes/LUZ.webp" id="2_ej4ue"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ej4ue"]
+atlas = ExtResource("1_erxby")
+region = Rect2(0, 0, 118, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxq73"]
+atlas = ExtResource("1_erxby")
+region = Rect2(118, 0, 118, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nq4p1"]
+atlas = ExtResource("1_erxby")
+region = Rect2(236, 0, 118, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y432n"]
+atlas = ExtResource("1_erxby")
+region = Rect2(354, 0, 118, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4alha"]
+atlas = ExtResource("1_erxby")
+region = Rect2(472, 0, 118, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p21hk"]
+atlas = ExtResource("1_erxby")
+region = Rect2(590, 0, 118, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xycdo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ej4ue")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxq73")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nq4p1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y432n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4alha")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p21hk")
+}],
+"loop": true,
+"name": &"default",
+"speed": 7.0
+}]
+
+[node name="TIENDA" type="AnimatableBody2D" unique_id=26077040]
+z_index = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1576633119]
+sprite_frames = SubResource("SpriteFrames_xycdo")
+autoplay = "default"
+frame_progress = 0.3350119
+
+[node name="PointLight2D" type="PointLight2D" parent="AnimatedSprite2D" unique_id=921811060]
+position = Vector2(-49, 34)
+texture = ExtResource("2_ej4ue")
+
+[node name="PointLight2D2" type="PointLight2D" parent="AnimatedSprite2D" unique_id=1770200457]
+position = Vector2(49, 34)
+texture = ExtResource("2_ej4ue")
